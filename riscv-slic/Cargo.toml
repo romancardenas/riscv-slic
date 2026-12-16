@@ -16,8 +16,8 @@ features = ["clint-backend"]
 
 [dependencies]
 critical-section = "1.2.0"
-heapless = "0.8.0"
-riscv = "0.12.1"
+heapless = "0.9.4"
+riscv = "0.16"
 riscv-slic-macros = { path = "../riscv-slic-macros", version = "0.2.0" }
 
 [features]
