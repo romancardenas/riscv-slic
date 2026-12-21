@@ -15,11 +15,11 @@ jobs:
   ci-linux:
     strategy:
       matrix:
-        # All generated code should be running on stable now, MRSV is 1.76.0
+        # All generated code should be running on stable now, MRSV is 1.81.0
         toolchain: 
         - stable
         - nightly
-        - 1.76.0
+        - 1.81.0
         cargo_flags:
           - "clint-backend"
           - "mecall-backend"
