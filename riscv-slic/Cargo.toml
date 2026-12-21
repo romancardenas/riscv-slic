@@ -1,6 +1,6 @@
 [package]
 name = "riscv-slic"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2021"
 description = "RISC-V Software-Level Interrupt Controller"
 license = "MIT"
@@ -21,9 +21,20 @@ riscv = "0.16"
 riscv-slic-macros = { path = "../riscv-slic-macros", version = "0.2.0" }
 
 [features]
-msoft = [] # do not enable this feature directly. Use one of the *-backend features instead
-ssoft = ["riscv/s-mode"] # do not enable this feature directly. Use one of the *-backend features instead
+msoft = [
+] # do not enable this feature directly. Use one of the *-backend features instead
+ssoft = [
+    "riscv/s-mode",
+] # do not enable this feature directly. Use one of the *-backend features instead
 
-clint-backend = ["msoft", "riscv-slic-macros/clint-backend"] # enable this feature to use the CLINT peripheral as SWI backend
-mecall-backend = ["riscv-slic-macros/mecall-backend"] # enable this feature to use the machine-level ECALL instruction as SWI backend
-ssoft-backend = ["ssoft", "riscv-slic-macros/ssoft-backend"] # enable this feature to use supervisor-level software interrupts as SWI backend
+clint-backend = [
+    "msoft",
+    "riscv-slic-macros/clint-backend",
+] # enable this feature to use the CLINT peripheral as SWI backend
+mecall-backend = [
+    "riscv-slic-macros/mecall-backend",
+] # enable this feature to use the machine-level ECALL instruction as SWI backend
+ssoft-backend = [
+    "ssoft",
+    "riscv-slic-macros/ssoft-backend",
+] # enable this feature to use supervisor-level software interrupts as SWI backend
